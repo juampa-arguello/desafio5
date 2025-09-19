@@ -5,10 +5,14 @@ body {
 /* Hero Section */
 
 #Hero-Section {
-  background-image: url("../img/bg-hero.jpg");
+  background-image: url("../img/banner-principal.avif");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: left;
+}
+
+.img-fluid{
+  height: 100px;
 }
 
 /* Mis trabajos */
